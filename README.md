@@ -34,6 +34,7 @@ $ cat /etc/profile.d/daniel.conf
 **Languages & Runtimes**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=orange)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -131,6 +132,37 @@ Gestor de contraseñas local en CLI. Sin nube, sin telemetría, solo tú y la mo
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=orange)
 ![Security](https://img.shields.io/badge/Security-ChaCha20-FFD700?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🦗 [MANTIS](https://github.com/DanielQuintanillaPaniagua/MANTIS)
+
+Herramienta CLI que lee specs OpenAPI y detecta fallos de autorización que otros scanners no ven.
+
+- 🔍 BOLA, BFLA y saltos de estado de negocio
+- 👥 Matriz multi-identidad (admin vs empleado)
+- 🧱 Política de destino fail-closed + presupuesto de requests
+- 🛡️ GPL v3 — código auditable
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Security](https://img.shields.io/badge/Security-API_AuthZ-00ff41?style=flat-square)
+
+</td>
+<td width="50%">
+
+### 🔒 Próximamente
+
+Un nuevo proyecto open source está en camino.
+
+- 🚧 En desarrollo
+- ⚡ Misma filosofía: código abierto, privacidad, auditable
+- 📡 Síguelo en GitHub para enterarte
+
+![Status](https://img.shields.io/badge/Status-Coming_Soon-00ff41?style=flat-square)
 
 </td>
 </tr>

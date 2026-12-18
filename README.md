@@ -182,6 +182,16 @@ Un nuevo proyecto open source está en camino.
 
 ---
 
+## 🏅 Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/7155f456-7626-42e4-9844-604329279a0c/public_url">
+    <img src="assets/aws-cloud-essentials.png" alt="AWS Knowledge: Cloud Essentials - Training Badge" height="150"/>
+  </a>
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
